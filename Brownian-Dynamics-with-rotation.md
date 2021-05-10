@@ -2,7 +2,7 @@ This module solves the Brownian translations and rotation of spherical particles
 
 The translational equation of motion is:
 
-   dX = K·X·dt + M·F·dt + sqrt(2·kb·T·dt)·B·dW
+   `dX = K·X·dt + M·F·dt + sqrt(2·kb·T·dt)·B·dW`
 
 Where:
 
@@ -14,13 +14,14 @@ Where:
 
 The rotational equation of motion is:
 
-   dphi =  Mr·Tor·dt + sqrt(2·kb·T·dt)·Br·dWr
+   `dphi =  Mr·Tor·dt + sqrt(2·kb·T·dt)·Br·dWr`
 
-   Q[t+dt] = dQ*Q[t]
+   `Q[t+dt] = dQ*Q[t]`
 
 Where:
 
 * dphi - Rotation vector
+* Tor - Total torque acting on the particles
 * Mr - Mobility -> Mr = Dr/kT
 * Q - Quaternion encoding the orientation of the particles
 * dQ - Quaternion encoding the rotation vector
@@ -32,14 +33,19 @@ Particles are spherical, so the translation and the rotation are uncoupled
 
 **Test**
 
-The module has being tested comparing the analytical result for the mean value of the angle formed by the orientation of the particle at time t_0 and the orientatino of the particle at time t_0+t:
-<cos(theta)>(t)=exp(-2·Dr·t)
+The module has being tested using the analytical result for the mean value of the angle formed by the orientation of the particle at time t_0 and the orientation of the particle at time t_0+t:
+
+`<cos(theta)>(t)=exp(-2·Dr·t)`
 
 Where Dr = kb·T/(8·pi·vis·rh^3) is the rotational diffusion coefficent.
+
+The test has been made using the code testBDR.cu
 
 In figure 1 we can see the comparation between the analytical solution and the results of the simulation for two cases:
 * r = 3; kbT = 3; viscosity = 2/(8*pi) (red)
 * r = 3; kbT = 1; viscosity = 4/(8*pi) (green)
 
 ![](https://github.com/PabloPalaciosAlonso/UAMMD-extensions/blob/master/Test.png)
+
+In both cases the agreement between the simulation and the analytical case are execelent.
 
