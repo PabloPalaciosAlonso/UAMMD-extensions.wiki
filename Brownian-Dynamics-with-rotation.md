@@ -7,7 +7,7 @@ The translational equation of motion is:
 Where:
 
 * X - Positions
-* Mt - Mobility -> Mt = Dt/kT
+* Mt - Translational mobility -> Mt = Dt/kT
 * K - Shear matrix
 * dWt- Brownian noise vector (gaussian numbers with mean=0, std=1)
 * Bt - Bt*Bt^T = Mt -> i.e Cholesky decomposition B=chol(Mt) or Square root Bt=sqrt(Mt)
@@ -22,7 +22,7 @@ Where:
 
 * dphi - Rotation vector
 * Tor - Total torque acting on the particles
-* Mr - Mobility -> Mr = Dr/kT
+* Mr - Rotational mobility -> Mr = Dr/kT
 * Q - Quaternion encoding the orientation of the particles
 * dQ - Quaternion encoding the rotation vector
 * dWr- Brownian noise vector (gaussian numbers with mean=0, std=1)
