@@ -52,5 +52,6 @@ In both cases the agreement between the simulation and the analytical case are e
 **References**
 
 [1] https://aip.scitation.org/doi/10.1063/1.4932062
+
 [2] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453791/
 
