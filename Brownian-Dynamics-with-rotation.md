@@ -26,7 +26,7 @@ Where:
 * Q - Quaternion encoding the orientation of the particles
 * dQ - Quaternion encoding the rotation vector
 * dWr- Brownian noise vector (gaussian numbers with mean=0, std=1)
-* Br - Br*Br^T = Mr -> i.e Cholesky decomposition B=chol(Mr) or Square root Br=sqrt(Mr)
+* Br - Br*Br^T = Mr -> i.e Cholesky decomposition Br=chol(Mr) or Square root Br=sqrt(Mr)
 * \* - Product between 2 quaternions
 
 Particles are spherical, so the translation and the rotation are uncoupled
