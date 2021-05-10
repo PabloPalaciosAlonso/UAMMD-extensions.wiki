@@ -41,3 +41,5 @@ In figure 1 we can see the comparation between the analytical solution and the r
 * r = 3; kbT = 3; viscosity = 2/(8*pi) (red)
 * r = 3; kbT = 1; viscosity = 4/(8*pi) (green)
 
+![](https://github.com/PabloPalaciosAlonso/UAMMD-extensions/blob/master/Test.png)
+
