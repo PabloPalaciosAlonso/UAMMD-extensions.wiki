@@ -1,8 +1,8 @@
-This module solves the Brownian translations and rotation of spherical particles using the Euler-Maruyama scheme.
+This module solves the Brownian translation and rotation of spherical particles without hydrodynamic interactions using the Euler-Maruyama scheme.
 
 The translational equation of motion is:
 
-   `dX = K·X·dt + M·F·dt + sqrt(2·kb·T·dt)·Bt·dWt`
+   `dX = K·X·dt + Mt·F·dt + sqrt(2·kb·T·dt)·Bt·dWt`
 
 Where:
 
