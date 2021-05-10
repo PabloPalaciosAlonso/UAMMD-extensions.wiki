@@ -42,8 +42,8 @@ Where Dr = kb·T/(8·pi·vis·rh^3) is the rotational diffusion coefficent.
 The test has been made using the code testBDR.cu
 
 In figure 1 we can see the comparation between the analytical solution and the results of the simulation for two cases:
-* r = 3; kbT = 3; viscosity = 2/(8*pi) (red)
-* r = 3; kbT = 1; viscosity = 4/(8*pi) (green)
+* r = 3; kbT = 3; viscosity = 2/(8*pi) (green)
+* r = 3; kbT = 1; viscosity = 4/(8*pi) (red)
 
 ![](https://github.com/PabloPalaciosAlonso/UAMMD-extensions/blob/master/Test.png)
 
