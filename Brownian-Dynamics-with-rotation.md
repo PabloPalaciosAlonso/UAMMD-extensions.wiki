@@ -2,7 +2,7 @@ This module solves the Brownian translations and rotation of spherical particles
 
 The translational equation of motion is:
 
-   `dX = K·X·dt + M·F·dt + sqrt(2·kb·T·dt)·B·dW`
+   `dX = K·X·dt + M·F·dt + sqrt(2·kb·T·dt)·Bt·dWt`
 
 Where:
 
