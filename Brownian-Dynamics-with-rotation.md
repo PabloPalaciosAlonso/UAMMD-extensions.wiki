@@ -12,7 +12,7 @@ Where:
 * dWt- Brownian noise vector (gaussian numbers with mean=0, std=1)
 * Bt - Bt*Bt^T = Mt -> i.e Cholesky decomposition B=chol(Mt) or Square root Bt=sqrt(Mt)
 
-The rotational equation of motion is:
+The rotational equation of motion is [1]:
 
    `dphi =  Mr·Tor·dt + sqrt(2·kb·T·dt)·Br·dWr`
 
@@ -33,7 +33,7 @@ Particles are spherical, so the translation and the rotation are uncoupled
 
 **Test**
 
-The module has being tested using the analytical result for the mean value of the angle formed by the orientation of the particle at time t_0 and the orientation of the particle at time t_0+t:
+The module has being tested using the analytical result for the mean value of the angle formed by the orientation of the particle at time t_0 and the orientation of the particle at time t_0+t [2]:
 
 `<cos(theta)>(t)=exp(-2·Dr·t)`
 
@@ -48,4 +48,9 @@ In figure 1 we can see the comparation between the analytical solution and the r
 ![](https://github.com/PabloPalaciosAlonso/UAMMD-extensions/blob/master/Test.png)
 
 In both cases the agreement between the simulation and the analytical case are execelent.
+
+**References**
+
+[1] https://aip.scitation.org/doi/10.1063/1.4932062
+[2] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5453791/
 
